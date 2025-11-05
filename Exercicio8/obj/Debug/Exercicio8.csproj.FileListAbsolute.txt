@@ -1,0 +1,7 @@
+C:\Users\E38365\source\repos\ExercicioCSharp\Exercicio8\bin\Debug\Exercicio8.exe.config
+C:\Users\E38365\source\repos\ExercicioCSharp\Exercicio8\bin\Debug\Exercicio8.exe
+C:\Users\E38365\source\repos\ExercicioCSharp\Exercicio8\bin\Debug\Exercicio8.pdb
+C:\Users\E38365\source\repos\ExercicioCSharp\Exercicio8\obj\Debug\Exercicio8.csprojAssemblyReference.cache
+C:\Users\E38365\source\repos\ExercicioCSharp\Exercicio8\obj\Debug\Exercicio8.csproj.CoreCompileInputs.cache
+C:\Users\E38365\source\repos\ExercicioCSharp\Exercicio8\obj\Debug\Exercicio8.exe
+C:\Users\E38365\source\repos\ExercicioCSharp\Exercicio8\obj\Debug\Exercicio8.pdb
